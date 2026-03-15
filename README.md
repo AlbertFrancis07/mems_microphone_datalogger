@@ -1,0 +1,1 @@
+Interface SPH0645 MICROPHONE with STM32f411RE nucleo board using I2S protocol and live record the data recieved  from microphone in a SD card formatted in FAT32 filesystem using SDIO interface

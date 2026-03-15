@@ -1,0 +1,5 @@
+../Core/Src/audio_sd.c:29:6:init_wave_header	4	static
+../Core/Src/audio_sd.c:49:6:sd_card_init	8	static
+../Core/Src/audio_sd.c:63:6:start_recording	8	static
+../Core/Src/audio_sd.c:82:6:write2wav_file	16	static
+../Core/Src/audio_sd.c:90:6:stop_recording	8	static
